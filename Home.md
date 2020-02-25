@@ -1,13 +1,11 @@
 ## Welcome to the Chem_1311 wiki!
 ## You can find all the assignments here: https://www.numerade.com/home/
 
-## *GOOGLE DRIVE*: [GET THE TEXTBOOK HERE ](https://drive.google.com/file/d/1qu3g8Q8etmBOR7cKcJB6IS1FgewpAKgo/view?usp=sharing) 
-
-| Torrent file(please seed) | Run out of time|  |
+### *GOOGLE DRIVE*: [GET THE TEXTBOOK HERE ](https://drive.google.com/file/d/1qu3g8Q8etmBOR7cKcJB6IS1FgewpAKgo/view?usp=sharing) 
+| Torrent file(please seed) | Run out of time| Can't view on moblie devices? |
 | --- | --- | --- |
-|[Torrent file ](https://thepiratebay.org/torrent/18327335/Chemistry__The_Central_Science_14th_ed_-_Brown)    | [How to glitch a file ](https://www.youtube.com/watch?v=ypcV1UHRyP0&t)     |      |
+|[Torrent file ](https://thepiratebay.org/torrent/18327335/Chemistry__The_Central_Science_14th_ed_-_Brown)    | [How to glitch a file ](https://www.youtube.com/watch?v=ypcV1UHRyP0&t)     |replace ` .webm with .mp4`      |
 > HASH: efd70ba63d965024491ab843d319567ec86f6d98
-
 # EXAM 1
 | Chapter 1 | Chapter 2 | Chapter 3 |
 | --- | --- | --- |
