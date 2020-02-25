@@ -2,9 +2,9 @@
 ## You can find all the assignments here: https://www.numerade.com/home/
 
 ### *GOOGLE DRIVE*: [GET THE TEXTBOOK HERE ](https://drive.google.com/file/d/1qu3g8Q8etmBOR7cKcJB6IS1FgewpAKgo/view?usp=sharing) 
-| Torrent file(please seed) | Run out of time| Can't view on moblie devices? |
+| Torrent file(please seed) | Run out of time| MacOsx issues with lockdown bypass |
 | --- | --- | --- |
-|[Torrent file ](https://thepiratebay.org/torrent/18327335/Chemistry__The_Central_Science_14th_ed_-_Brown)    | [How to glitch a file ](https://www.youtube.com/watch?v=ypcV1UHRyP0&t)     |replace ` .webm with .mp4`      |
+|[Torrent file ](https://thepiratebay.org/torrent/18327335/Chemistry__The_Central_Science_14th_ed_-_Brown)    | [How to glitch a file ](https://www.youtube.com/watch?v=ypcV1UHRyP0&t)     |#todo:log issues and find fix      |
 > HASH: efd70ba63d965024491ab843d319567ec86f6d98
 # EXAM 1 
 >Visit this project for the lockdown bypass:
@@ -14,35 +14,35 @@ https://github.com/melotic/ThreateningYeti
 
 | Chapter 1 | Chapter 2 | Chapter 3 |
 | --- | --- | --- |
-|  [1.14](https://cdn.numerade.com/encoded/03ea2a7c-2ac3-4b8b-9a48-71183b4c874d.webm)|[2.4 ](https://cdn.numerade.com/encoded/1fddc0e4-8b63-49d9-9e4d-afee4aa432f4.webm)
-|  [1.16](https://cdn.numerade.com/encoded/d2bfee1c-b539-4502-847b-307e3b3ea8b0.webm)|[2.6 ](https://cdn.numerade.com/encoded/b367984c-cc4a-4188-b243-0cbeec3e3efa.webm)
-|  [1.21](https://cdn.numerade.com/encoded/c8474707-bec8-49b9-8a4c-9691f83d37a5.webm)|[2.15](https://cdn.numerade.com/encoded/9ada370c-a1e6-4eb3-b889-8cf0058d569b.webm)
-|  [1.25](https://cdn.numerade.com/encoded/8e76d1b3-00e8-453a-9601-c1bfef7177d7.webm)|[2.23](https://cdn.numerade.com/encoded/06e4eb46-3927-49bd-829a-d0ca90e0a8f9.mp4)
-|  [1.33](https://cdn.numerade.com/encoded/c6ff5f76-0e02-4a80-a96f-c0e5e9db95c0.webm)|[2.25](https://cdn.numerade.com/encoded/4fdb3c22-f6c1-479d-b330-f31212861c0d.webm)
-|  [1.37: a,b,d ](https://cdn.numerade.com/encoded/868f7fe6-6508-4d1c-bbd4-11ac306fd61b.webm)|[2.29](https://cdn.numerade.com/encoded/56f9b163-fc8b-427a-83f5-02e41ef28251.webm)
-|  [1.46](https://cdn.numerade.com/encoded/dffad195-acf0-4c67-b804-70ae0a6d29a1.webm)|[2.35](https://cdn.numerade.com/encoded/d75cb67a-b95b-4e91-ab8c-69ca53043ea4.webm)
-|  [1.47](https://cdn.numerade.com/encoded/2a08d465-dc87-462a-89ba-078fffd3f98d.webm)|[2.39](https://cdn.numerade.com/encoded/e4d41a45-a41d-4834-980e-d3d772c84a41.webm)
-|  [1.49](https://cdn.numerade.com/encoded/85bc094b-36fd-476d-a9fa-e51871cccfe9.webm)|[2.41](https://cdn.numerade.com/encoded/8f584e2c-7a63-4459-b810-a3f6c37c5137.webm)
-|  [1.51](https://cdn.numerade.com/encoded/fe1295ac-405c-4985-afde-664a197abf5f.webm)|[2.49](https://cdn.numerade.com/encoded/d16c4322-0042-4d93-9925-b04d08bccb28.webm)
-|  [1.55](https://cdn.numerade.com/encoded/726e6ddc-bc92-430f-88f4-75b0e6d05936.webm)|[2.51](https://cdn.numerade.com/encoded/4caae568-976f-4751-bfdc-97a0aa723357.webm)
-|  [1.57](https://cdn.numerade.com/encoded/c76e6b24-0591-4c82-bb77-ac124bbff608.webm)|[2.55](https://cdn.numerade.com/encoded/b00adec7-d48e-4547-8feb-40b9a7d3927a.webm)|
-| |[2.59](https://cdn.numerade.com/encoded/2790b533-6106-461d-ab11-b53881e4c8c9.webm)|
-| |[2.62](https://cdn.numerade.com/encoded/79594050-5f10-454e-bcb2-24e2b6f42ef4.webm)|
-| |[2.64](https://cdn.numerade.com/encoded/90f39d3b-24ff-46cb-975c-d110e3b3148d.webm)|
-| |[2.66](https://cdn.numerade.com/encoded/bf0ef40f-3775-488d-892f-089287040f1c.webm)|
-| |[2.72](https://cdn.numerade.com/encoded/fc9cea05-656b-4e19-bfde-d38a9e1dc9bf.webm)|
-| |[2.73](https://cdn.numerade.com/encoded/d2242b82-66ac-4d75-92ef-eb27f4af33d2.webm)|
-| |[2.75](https://cdn.numerade.com/encoded/177c638c-7563-4abd-8d80-dc794c147a94.webm)|
-| |[2.76](https://cdn.numerade.com/encoded/2b86ecad-5da0-45b7-8ad3-6733951d8d7f.webm)|
-||| [3.12](https://cdn.numerade.com/encoded/d1443e49-3cfd-4817-8a28-91e764233f26.webm)|
-||| [3.14a & b](https://cdn.numerade.com/encoded/ae98a180-2616-424a-ad32-bbf73364cfc7.webm)|
-||| [3.21](https://cdn.numerade.com/encoded/1957067c-0e54-4e90-a504-1994a4ca340a.webm)|
-||| [3.23](https://cdn.numerade.com/encoded/b430a55b-4a09-4f0e-8730-479841fe4389.webm)|
-||| [3.25](https://cdn.numerade.com/encoded/6eab1ea4-0a42-455d-8232-a21036bf04e2.webm)|
-||| [3.36](https://cdn.numerade.com/encoded/7f820f52-296f-4559-9dd1-e8f66ebeb0f4.webm)|
-||| [3.48 a & b](https://cdn.numerade.com/encoded/69ee4616-c48d-4237-b764-7a4c95e3b775.webm)|
-||| [3.54b](https://cdn.numerade.com/encoded/20a65203-c7a5-4db2-8ad4-fef395df39b6.webm)|
-||| [3.61](https://cdn.numerade.com/encoded/a1572791-9424-48d1-ad96-198e7142c4f7.webm)|
+|  [1.14](https://cdn.numerade.com/encoded/03ea2a7c-2ac3-4b8b-9a48-71183b4c874d.mp4)|[2.4 ](https://cdn.numerade.com/encoded/1fddc0e4-8b63-49d9-9e4d-afee4aa432f4.mp4)
+|  [1.16](https://cdn.numerade.com/encoded/d2bfee1c-b539-4502-847b-307e3b3ea8b0.mp4)|[2.6 ](https://cdn.numerade.com/encoded/b367984c-cc4a-4188-b243-0cbeec3e3efa.mp4)
+|  [1.21](https://cdn.numerade.com/encoded/c8474707-bec8-49b9-8a4c-9691f83d37a5.mp4)|[2.15](https://cdn.numerade.com/encoded/9ada370c-a1e6-4eb3-b889-8cf0058d569b.mp4)
+|  [1.25](https://cdn.numerade.com/encoded/8e76d1b3-00e8-453a-9601-c1bfef7177d7.mp4)|[2.23](https://cdn.numerade.com/encoded/06e4eb46-3927-49bd-829a-d0ca90e0a8f9.mp4)
+|  [1.33](https://cdn.numerade.com/encoded/c6ff5f76-0e02-4a80-a96f-c0e5e9db95c0.mp4)|[2.25](https://cdn.numerade.com/encoded/4fdb3c22-f6c1-479d-b330-f31212861c0d.mp4)
+|  [1.37: a,b,d ](https://cdn.numerade.com/encoded/868f7fe6-6508-4d1c-bbd4-11ac306fd61b.mp4)|[2.29](https://cdn.numerade.com/encoded/56f9b163-fc8b-427a-83f5-02e41ef28251.mp4)
+|  [1.46](https://cdn.numerade.com/encoded/dffad195-acf0-4c67-b804-70ae0a6d29a1.mp4)|[2.35](https://cdn.numerade.com/encoded/d75cb67a-b95b-4e91-ab8c-69ca53043ea4.mp4)
+|  [1.47](https://cdn.numerade.com/encoded/2a08d465-dc87-462a-89ba-078fffd3f98d.mp4)|[2.39](https://cdn.numerade.com/encoded/e4d41a45-a41d-4834-980e-d3d772c84a41.mp4)
+|  [1.49](https://cdn.numerade.com/encoded/85bc094b-36fd-476d-a9fa-e51871cccfe9.mp4)|[2.41](https://cdn.numerade.com/encoded/8f584e2c-7a63-4459-b810-a3f6c37c5137.mp4)
+|  [1.51](https://cdn.numerade.com/encoded/fe1295ac-405c-4985-afde-664a197abf5f.mp4)|[2.49](https://cdn.numerade.com/encoded/d16c4322-0042-4d93-9925-b04d08bccb28.mp4)
+|  [1.55](https://cdn.numerade.com/encoded/726e6ddc-bc92-430f-88f4-75b0e6d05936.mp4)|[2.51](https://cdn.numerade.com/encoded/4caae568-976f-4751-bfdc-97a0aa723357.mp4)
+|  [1.57](https://cdn.numerade.com/encoded/c76e6b24-0591-4c82-bb77-ac124bbff608.mp4)|[2.55](https://cdn.numerade.com/encoded/b00adec7-d48e-4547-8feb-40b9a7d3927a.mp4)|
+| |[2.59](https://cdn.numerade.com/encoded/2790b533-6106-461d-ab11-b53881e4c8c9.mp4)|
+| |[2.62](https://cdn.numerade.com/encoded/79594050-5f10-454e-bcb2-24e2b6f42ef4.mp4)|
+| |[2.64](https://cdn.numerade.com/encoded/90f39d3b-24ff-46cb-975c-d110e3b3148d.mp4)|
+| |[2.66](https://cdn.numerade.com/encoded/bf0ef40f-3775-488d-892f-089287040f1c.mp4)|
+| |[2.72](https://cdn.numerade.com/encoded/fc9cea05-656b-4e19-bfde-d38a9e1dc9bf.mp4)|
+| |[2.73](https://cdn.numerade.com/encoded/d2242b82-66ac-4d75-92ef-eb27f4af33d2.mp4)|
+| |[2.75](https://cdn.numerade.com/encoded/177c638c-7563-4abd-8d80-dc794c147a94.mp4)|
+| |[2.76](https://cdn.numerade.com/encoded/2b86ecad-5da0-45b7-8ad3-6733951d8d7f.mp4)|
+||| [3.12](https://cdn.numerade.com/encoded/d1443e49-3cfd-4817-8a28-91e764233f26.mp4)|
+||| [3.14a & b](https://cdn.numerade.com/encoded/ae98a180-2616-424a-ad32-bbf73364cfc7.mp4)|
+||| [3.21](https://cdn.numerade.com/encoded/1957067c-0e54-4e90-a504-1994a4ca340a.mp4)|
+||| [3.23](https://cdn.numerade.com/encoded/b430a55b-4a09-4f0e-8730-479841fe4389.mp4)|
+||| [3.25](https://cdn.numerade.com/encoded/6eab1ea4-0a42-455d-8232-a21036bf04e2.mp4)|
+||| [3.36](https://cdn.numerade.com/encoded/7f820f52-296f-4559-9dd1-e8f66ebeb0f4.mp4)|
+||| [3.48 a & b](https://cdn.numerade.com/encoded/69ee4616-c48d-4237-b764-7a4c95e3b775.mp4)|
+||| [3.54b](https://cdn.numerade.com/encoded/20a65203-c7a5-4db2-8ad4-fef395df39b6.mp4)|
+||| [3.61](https://cdn.numerade.com/encoded/a1572791-9424-48d1-ad96-198e7142c4f7.mp4)|
 
 EXAM: 2
 `todo : 02/27/2020`
