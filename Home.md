@@ -6,7 +6,10 @@
 | --- | --- | --- |
 |[Torrent file ](https://thepiratebay.org/torrent/18327335/Chemistry__The_Central_Science_14th_ed_-_Brown)    | [How to glitch a file ](https://www.youtube.com/watch?v=ypcV1UHRyP0&t)     |replace ` .webm with .mp4`      |
 > HASH: efd70ba63d965024491ab843d319567ec86f6d98
-# EXAM 1
+# EXAM 1 
+Visit this project for the lockdown bypass:
+https://github.com/melotic/ThreateningYeti
+
 | Chapter 1 | Chapter 2 | Chapter 3 |
 | --- | --- | --- |
 |  [1.14](https://cdn.numerade.com/encoded/03ea2a7c-2ac3-4b8b-9a48-71183b4c874d.webm)|[2.4 ](https://cdn.numerade.com/encoded/1fddc0e4-8b63-49d9-9e4d-afee4aa432f4.webm)
