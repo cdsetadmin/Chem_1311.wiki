@@ -12,7 +12,7 @@ HASH: efd70ba63d965024491ab843d319567ec86f6d98, just incase the torrent gets del
 https://www.youtube.com/watch?v=ypcV1UHRyP0&t=392s
 
 # EXAM 1
-[1.14](https://www.numerade.com/questions/classify-each-of-the-following-as-a-pure-substance-or-a-mixture-if-a-mixture-indicate-whether-it-i-2/)
+[1.14](https://cdn.numerade.com/encoded/03ea2a7c-2ac3-4b8b-9a48-71183b4c874d.webm)
 
 
 
