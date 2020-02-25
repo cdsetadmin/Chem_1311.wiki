@@ -1,15 +1,12 @@
 ## Welcome to the Chem_1311 wiki!
-
-TEXTBOOK: PLEASE SEED:
-https://thepiratebay.org/torrent/18327335/Chemistry__The_Central_Science_14th_ed_-_Brown
-HASH: efd70ba63d965024491ab843d319567ec86f6d98, just incase the torrent gets deleted. Google the hash
+## You can find all the assignments here: https://www.numerade.com/home/
 
 ## *GOOGLE DRIVE*: [GET THE TEXTBOOK HERE ](https://drive.google.com/file/d/1qu3g8Q8etmBOR7cKcJB6IS1FgewpAKgo/view?usp=sharing) 
 
-**HOW TO GLITCH A FILE**:
-https://www.youtube.com/watch?v=ypcV1UHRyP0&t=392s
-### Can't view the link on mobile devices? change .webm to .mp4 in the address bar.
-If you can't view it, sign up at https://www.numerade.com/home/
+| Torrent file(please seed) | Run out of time|  |
+| --- | --- | --- |
+|[Torrent file ](https://thepiratebay.org/torrent/18327335/Chemistry__The_Central_Science_14th_ed_-_Brown)    | [How to glitch a file ](https://www.youtube.com/watch?v=ypcV1UHRyP0&t)     |      |
+> HASH: efd70ba63d965024491ab843d319567ec86f6d98
 
 # EXAM 1
 | Chapter 1 | Chapter 2 | Chapter 3 |
@@ -45,11 +42,12 @@ If you can't view it, sign up at https://www.numerade.com/home/
 ||| [3.61](https://cdn.numerade.com/encoded/a1572791-9424-48d1-ad96-198e7142c4f7.webm)|
 
 EXAM: 2
-All the chapters required: 
+`todo : 02/27/2020`
 
 
 EXAM: 3
-All the chapters required: 
+`todo : 02/30/2020`
+
 
 
 Calculator programs, even though no graphing calculators are allowed. 
