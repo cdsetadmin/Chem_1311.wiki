@@ -1,9 +1,7 @@
 ## Welcome to the Chem_1311 wiki!
 
-This is to help with Chem-1331
-DISCLAIMER: These methods are based on the fact I do not have time to study for this class or internalize the material covered. 
-
-
+This is to help with Chem-1331, The information was too much so I created this.
+### __DISCLAIMER: These methods are based on the fact I do not have time to study for this class or internalize the material covered. __
 
 
 TEXTBOOK: PLEASE SEED:
@@ -15,10 +13,10 @@ HASH: efd70ba63d965024491ab843d319567ec86f6d98, just incase the torrent gets del
 **HOW TO GLITCH A FILE**:
 https://www.youtube.com/watch?v=ypcV1UHRyP0&t=392s
 
+# EXAM 1
+[1.14](https://www.numerade.com/questions/classify-each-of-the-following-as-a-pure-substance-or-a-mixture-if-a-mixture-indicate-whether-it-i-2/)
 
 
-EXAM: 1 
-All the chapters required: 
 
 
 
