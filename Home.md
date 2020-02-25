@@ -8,6 +8,8 @@ HASH: efd70ba63d965024491ab843d319567ec86f6d98, just incase the torrent gets del
 
 **HOW TO GLITCH A FILE**:
 https://www.youtube.com/watch?v=ypcV1UHRyP0&t=392s
+### Can't view the link on mobile devices? change .webm to .mp4 in the address bar.
+If you can't view it, sign up at https://www.numerade.com/home/
 
 # EXAM 1
 | Chapter 1 | Chapter 2 | Chapter 3 |
@@ -32,7 +34,15 @@ https://www.youtube.com/watch?v=ypcV1UHRyP0&t=392s
 | |[2.73](https://cdn.numerade.com/encoded/d2242b82-66ac-4d75-92ef-eb27f4af33d2.webm)|
 | |[2.75](https://cdn.numerade.com/encoded/177c638c-7563-4abd-8d80-dc794c147a94.webm)|
 | |[2.76](https://cdn.numerade.com/encoded/2b86ecad-5da0-45b7-8ad3-6733951d8d7f.webm)|
-
+||| [3.12](https://cdn.numerade.com/encoded/d1443e49-3cfd-4817-8a28-91e764233f26.webm)|
+||| [3.14a & b](https://cdn.numerade.com/encoded/ae98a180-2616-424a-ad32-bbf73364cfc7.webm)|
+||| [3.21](https://cdn.numerade.com/encoded/1957067c-0e54-4e90-a504-1994a4ca340a.webm)|
+||| [3.23](https://cdn.numerade.com/encoded/b430a55b-4a09-4f0e-8730-479841fe4389.webm)|
+||| [3.25](https://cdn.numerade.com/encoded/6eab1ea4-0a42-455d-8232-a21036bf04e2.webm)|
+||| [3.36](https://cdn.numerade.com/encoded/7f820f52-296f-4559-9dd1-e8f66ebeb0f4.webm)|
+||| [3.48 a & b](https://cdn.numerade.com/encoded/69ee4616-c48d-4237-b764-7a4c95e3b775.webm)|
+||| [3.54b](https://cdn.numerade.com/encoded/20a65203-c7a5-4db2-8ad4-fef395df39b6.webm)|
+||| [3.61](https://cdn.numerade.com/encoded/a1572791-9424-48d1-ad96-198e7142c4f7.webm)|
 
 EXAM: 2
 All the chapters required: 
