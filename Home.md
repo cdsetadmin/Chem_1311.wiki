@@ -1,7 +1,5 @@
 ## Welcome to the Chem_1311 wiki!
 
-This is to help with Chem-1331, The information was too much so I created this.
-
 TEXTBOOK: PLEASE SEED:
 https://thepiratebay.org/torrent/18327335/Chemistry__The_Central_Science_14th_ed_-_Brown
 HASH: efd70ba63d965024491ab843d319567ec86f6d98, just incase the torrent gets deleted. Google the hash
@@ -12,13 +10,28 @@ HASH: efd70ba63d965024491ab843d319567ec86f6d98, just incase the torrent gets del
 https://www.youtube.com/watch?v=ypcV1UHRyP0&t=392s
 
 # EXAM 1
-CHAPTER 1 HOMEWORK
-* [1.14](https://cdn.numerade.com/encoded/03ea2a7c-2ac3-4b8b-9a48-71183b4c874d.webm)
-* [1.16](https://cdn.numerade.com/encoded/d2bfee1c-b539-4502-847b-307e3b3ea8b0.webm)
-* [1.21](https://cdn.numerade.com/encoded/c8474707-bec8-49b9-8a4c-9691f83d37a5.webm)
-* [1.25](https://cdn.numerade.com/encoded/8e76d1b3-00e8-453a-9601-c1bfef7177d7.webm)
-* [1.33](https://cdn.numerade.com/encoded/c6ff5f76-0e02-4a80-a96f-c0e5e9db95c0.webm)
-* [1.37: a,b,d ](https://cdn.numerade.com/encoded/868f7fe6-6508-4d1c-bbd4-11ac306fd61b.webm)
+| Chapter 1 | Chapter 2 | Chapter 3 |
+| --- | --- | --- |
+|  [1.14](https://cdn.numerade.com/encoded/03ea2a7c-2ac3-4b8b-9a48-71183b4c874d.webm)|[2.4 ](https://cdn.numerade.com/encoded/1fddc0e4-8b63-49d9-9e4d-afee4aa432f4.webm)
+|  [1.16](https://cdn.numerade.com/encoded/d2bfee1c-b539-4502-847b-307e3b3ea8b0.webm)|[2.6 ](https://cdn.numerade.com/encoded/b367984c-cc4a-4188-b243-0cbeec3e3efa.webm)
+|  [1.21](https://cdn.numerade.com/encoded/c8474707-bec8-49b9-8a4c-9691f83d37a5.webm)|[2.15](https://cdn.numerade.com/encoded/9ada370c-a1e6-4eb3-b889-8cf0058d569b.webm)
+|  [1.25](https://cdn.numerade.com/encoded/8e76d1b3-00e8-453a-9601-c1bfef7177d7.webm)|[2.23](https://cdn.numerade.com/encoded/06e4eb46-3927-49bd-829a-d0ca90e0a8f9.mp4)
+|  [1.33](https://cdn.numerade.com/encoded/c6ff5f76-0e02-4a80-a96f-c0e5e9db95c0.webm)|[2.25](https://cdn.numerade.com/encoded/4fdb3c22-f6c1-479d-b330-f31212861c0d.webm)
+|  [1.37: a,b,d ](https://cdn.numerade.com/encoded/868f7fe6-6508-4d1c-bbd4-11ac306fd61b.webm)|[2.29](https://cdn.numerade.com/encoded/56f9b163-fc8b-427a-83f5-02e41ef28251.webm)
+|  [1.46](https://cdn.numerade.com/encoded/dffad195-acf0-4c67-b804-70ae0a6d29a1.webm)|[2.35](https://cdn.numerade.com/encoded/d75cb67a-b95b-4e91-ab8c-69ca53043ea4.webm)
+|  [1.47](https://cdn.numerade.com/encoded/2a08d465-dc87-462a-89ba-078fffd3f98d.webm)|[2.39](https://cdn.numerade.com/encoded/e4d41a45-a41d-4834-980e-d3d772c84a41.webm)
+|  [1.49](https://cdn.numerade.com/encoded/85bc094b-36fd-476d-a9fa-e51871cccfe9.webm)|[2.41](https://cdn.numerade.com/encoded/8f584e2c-7a63-4459-b810-a3f6c37c5137.webm)
+|  [1.51](https://cdn.numerade.com/encoded/fe1295ac-405c-4985-afde-664a197abf5f.webm)|[2.49](https://cdn.numerade.com/encoded/d16c4322-0042-4d93-9925-b04d08bccb28.webm)
+|  [1.55](https://cdn.numerade.com/encoded/726e6ddc-bc92-430f-88f4-75b0e6d05936.webm)|[2.51](https://cdn.numerade.com/encoded/4caae568-976f-4751-bfdc-97a0aa723357.webm)
+|  [1.57](https://cdn.numerade.com/encoded/c76e6b24-0591-4c82-bb77-ac124bbff608.webm)|[2.55](https://cdn.numerade.com/encoded/b00adec7-d48e-4547-8feb-40b9a7d3927a.webm)|
+| |[2.59](https://cdn.numerade.com/encoded/2790b533-6106-461d-ab11-b53881e4c8c9.webm)|
+| |[2.62](https://cdn.numerade.com/encoded/79594050-5f10-454e-bcb2-24e2b6f42ef4.webm)|
+| |[2.64](https://cdn.numerade.com/encoded/90f39d3b-24ff-46cb-975c-d110e3b3148d.webm)|
+| |[2.66](https://cdn.numerade.com/encoded/bf0ef40f-3775-488d-892f-089287040f1c.webm)|
+| |[2.72](https://cdn.numerade.com/encoded/fc9cea05-656b-4e19-bfde-d38a9e1dc9bf.webm)|
+| |[2.73](https://cdn.numerade.com/encoded/d2242b82-66ac-4d75-92ef-eb27f4af33d2.webm)|
+| |[2.75](https://cdn.numerade.com/encoded/177c638c-7563-4abd-8d80-dc794c147a94.webm)|
+| |[2.76](https://cdn.numerade.com/encoded/2b86ecad-5da0-45b7-8ad3-6733951d8d7f.webm)|
 
 
 EXAM: 2
