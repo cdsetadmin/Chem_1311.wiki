@@ -1,8 +1,6 @@
 ## Welcome to the Chem_1311 wiki!
 
 This is to help with Chem-1331, The information was too much so I created this.
-### __DISCLAIMER: These methods are based on the fact I do not have time to study for this class or internalize the material covered. __
-
 
 TEXTBOOK: PLEASE SEED:
 https://thepiratebay.org/torrent/18327335/Chemistry__The_Central_Science_14th_ed_-_Brown
