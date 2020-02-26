@@ -6,13 +6,6 @@
 | --- | --- | --- |
 |[Torrent file ](https://thepiratebay.org/torrent/18327335/Chemistry__The_Central_Science_14th_ed_-_Brown)    | [How to glitch a file ](https://www.youtube.com/watch?v=ypcV1UHRyP0&t)     |#todo:log issues and find fix      |
 > HASH: efd70ba63d965024491ab843d319567ec86f6d98
-***
-## Lockdown how to bypass: 
-> Due to the Obfuscation, learn to ready binary data, It saves a lot of time with writing a chromium injection tool: A bit of research and you can bypass the desktop. There are chromium injection tools on GitHub. :), all you need is a debugger. 
-> For windows, with a bit of research, there are chromium injection tools available.  
-> Lockdown works by simply being a trojan; Look at this virus, learn how it works and you can bypass lockdown. 
-https://github.com/AHXR/Trojan.Win32.Lockdown
-***
 
 
 
