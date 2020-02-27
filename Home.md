@@ -48,6 +48,15 @@ EXAM: 2
 `todo : 02/27/2020`
 | Chapter 4  | Chapter 5 | Chapter 10 |
 | --- | --- | --- |
+| [4.21](https://cdn.numerade.com/encoded/631b92cb-a2b3-4eca-bd47-1d8c55c4a0bc.mp4)| null| null| 
+| [4.22](https://cdn.numerade.com/encoded/f27a4863-0220-4bca-8d2e-bf7d798f9fce.mp4)| | | 
+| [4.32](https://cdn.numerade.com/encoded/cc5457e4-6cd1-4731-abef-20920f4aedce.mp4)| | | 
+| [4.37](https://cdn.numerade.com/encoded/628c41f3-281a-4ff5-9870-ab558637791a.mp4)| | | 
+| [4.39](https://cdn.numerade.com/encoded/5e6ca63c-e82c-42cb-9155-057ff251ed13.mp4)| | | 
+| [4.51 a, b, c](https://cdn.numerade.com/encoded/db8f47f9-35c8-4121-8467-ad3d849cf07e.mp4)| | | 
+| [4.54 a](https://cdn.numerade.com/encoded/b0df2261-0a5d-40c5-91d4-795e2eff9cde.mp4)| | | 
+| [4.73](https://cdn.numerade.com/encoded/c5ba0d65-82a9-4836-b3f8-7cec0c086481.mp4)| | | 
+| [4.81](https://cdn.numerade.com/encoded/63f7287e-369c-4c1d-918b-454a45053be2.mp4)| | | 
 
 
 
