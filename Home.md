@@ -42,7 +42,7 @@
 ||| [3.54b](https://cdn.numerade.com/encoded/20a65203-c7a5-4db2-8ad4-fef395df39b6.mp4)|
 ||| [3.61](https://cdn.numerade.com/encoded/a1572791-9424-48d1-ad96-198e7142c4f7.mp4)|
 
-![Q:2.25](https://imgur.com/a/xX0Cfcq)
+![Q:2.25](https://i.imgur.com/hhxQJjo.png)
 
 EXAM: 2
 `todo : 02/27/2020`
