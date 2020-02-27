@@ -46,6 +46,9 @@
 
 EXAM: 2
 `todo : 02/27/2020`
+| Chapter 4  | Chapter 5 | Chapter 10 |
+| --- | --- | --- |
+
 
 
 EXAM: 3
