@@ -43,6 +43,7 @@
 ||| [3.61](https://cdn.numerade.com/encoded/a1572791-9424-48d1-ad96-198e7142c4f7.mp4)|
 
 ![Q:2.25](https://imgur.com/a/xX0Cfcq)
+
 EXAM: 2
 `todo : 02/27/2020`
 
