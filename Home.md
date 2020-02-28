@@ -1,5 +1,6 @@
 ## Welcome to the Chem_1311 wiki!
 ## You can find all the assignments here: https://www.numerade.com/home/
+## You can download all the calculator files here : https://www.ticalc.org/ 
 
 ### *GOOGLE DRIVE*: [GET THE TEXTBOOK HERE ](https://drive.google.com/file/d/1qu3g8Q8etmBOR7cKcJB6IS1FgewpAKgo/view?usp=sharing) 
 | Torrent file(please seed) | Run out of time| MacOsx issues with lockdown bypass |
@@ -74,6 +75,8 @@ EXAM: 3
 
 
 Calculator programs, even though no graphing calculators are allowed. 
+
+[Ti-84 Plus CE](https://github.com/cdsetadmin/Chem_1311)
 
 
 
