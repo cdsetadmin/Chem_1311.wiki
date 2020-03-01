@@ -9,10 +9,9 @@
 > HASH: efd70ba63d965024491ab843d319567ec86f6d98
 
 
-
+# EXAM: 1
 | Chapter 1  | Chapter 2 | Chapter 3 |
 | --- | --- | --- |
-| ` Matter, Energy and Measurement` |
 |  [1.14](https://cdn.numerade.com/encoded/03ea2a7c-2ac3-4b8b-9a48-71183b4c874d.mp4)|[2.4 ](https://cdn.numerade.com/encoded/1fddc0e4-8b63-49d9-9e4d-afee4aa432f4.mp4)
 |  [1.16](https://cdn.numerade.com/encoded/d2bfee1c-b539-4502-847b-307e3b3ea8b0.mp4)|[2.6 ](https://cdn.numerade.com/encoded/b367984c-cc4a-4188-b243-0cbeec3e3efa.mp4)
 |  [1.21](https://cdn.numerade.com/encoded/c8474707-bec8-49b9-8a4c-9691f83d37a5.mp4)|[2.15](https://cdn.numerade.com/encoded/9ada370c-a1e6-4eb3-b889-8cf0058d569b.mp4)
@@ -45,8 +44,8 @@
 
 ![Q:2.25](https://i.imgur.com/hhxQJjo.png)
 
-EXAM: 2
-`todo : 02/27/2020`
+# EXAM: 2
+
 | Chapter 4  | Chapter 5 | Chapter 10 |
 | --- | --- | --- |
 | [4.21](https://cdn.numerade.com/encoded/631b92cb-a2b3-4eca-bd47-1d8c55c4a0bc.mp4)|
@@ -75,7 +74,6 @@ EXAM: 2
 
 EXAM: 3
 `todo : 03/02/2020`
-
 | Chapter 6  | Chapter 7 | Chapter 8 | Chapter 9 | Chapter 11 |
 | --- | --- | --- | --- | --- |
 |[6.19](https://cdn.numerade.com/encoded/e976b313-0350-477d-bd51-72ba1eadb651.mp4)||
