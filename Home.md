@@ -59,18 +59,31 @@ EXAM: 2
 | [4.73](https://cdn.numerade.com/encoded/c5ba0d65-82a9-4836-b3f8-7cec0c086481.mp4)|
 | [4.81](https://cdn.numerade.com/encoded/63f7287e-369c-4c1d-918b-454a45053be2.mp4)|
 | |[5.25](https://cdn.numerade.com/encoded/dbfbac5b-5024-4eb1-a785-89803fdaa39b.mp4)|
-| |[5.31](https://cdn.numerade.com/encoded/cc8379eb-72b8-4bc6-ae1b-212efb4421f1.mp4)
-| |[5.37](https://cdn.numerade.com/encoded/c945292b-bb0b-4884-812c-a01ae345a3d6.mp4)
-| |[5.43](https://cdn.numerade.com/encoded/e2043753-28be-4120-a451-48fcf112c779.mp4)
-| |[5.57](https://cdn.numerade.com/encoded/e8070715-fc6a-4f60-81fb-6b8a6ed93989.mp4)
-| |[5.65](https://cdn.numerade.com/encoded/79407cbe-d4d4-49ba-a0b1-fdcdbc2be88b.mp4)
-| |[5.73](https://cdn.numerade.com/encoded/88a41f83-2be0-425a-8414-f0e1313fd93e.mp4)
-| |[5.83](https://cdn.numerade.com/encoded/d7fe69fe-b594-4954-a4bf-1f454fc61acb.mp4)
-
-
+| |[5.31](https://cdn.numerade.com/encoded/cc8379eb-72b8-4bc6-ae1b-212efb4421f1.mp4)|
+| |[5.37](https://cdn.numerade.com/encoded/c945292b-bb0b-4884-812c-a01ae345a3d6.mp4)|
+| |[5.43](https://cdn.numerade.com/encoded/e2043753-28be-4120-a451-48fcf112c779.mp4)|
+| |[5.57](https://cdn.numerade.com/encoded/e8070715-fc6a-4f60-81fb-6b8a6ed93989.mp4)|
+| |[5.65](https://cdn.numerade.com/encoded/79407cbe-d4d4-49ba-a0b1-fdcdbc2be88b.mp4)|
+| |[5.73](https://cdn.numerade.com/encoded/88a41f83-2be0-425a-8414-f0e1313fd93e.mp4)|
+| |[5.83](https://cdn.numerade.com/encoded/d7fe69fe-b594-4954-a4bf-1f454fc61acb.mp4)|
+|||[10.26](https://cdn.numerade.com/encoded/fe3e40d5-ac31-4330-9b97-9819750f17d9.mp4)|
+|||[10.33](https://cdn.numerade.com/encoded/3a01187c-5142-4a55-aa0b-c8141cc7cb7c.mp4)|
+|||[10.34](https://cdn.numerade.com/encoded/cf0defa3-df8b-4e94-b27e-e58bf28ff73f.mp4)|
+|||[10.51](https://cdn.numerade.com/encoded/f2a38843-5c1f-4402-b709-aa0bdf3a43f7.mp4)|
+|||[10.55](https://cdn.numerade.com/encoded/d710bea9-aa16-4e6c-bdab-6772410288c8.mp4)|
+|||[10.64](https://cdn.numerade.com/encoded/3d264011-7cb2-4d46-be0d-f0c456ba5b86.mp4)|
 
 EXAM: 3
 `todo : 03/02/2020`
+
+| Chapter 6  | Chapter 7 | Chapter 8 | Chapter 9 | Chapter 11 |
+| --- | --- | --- | --- | --- |
+|[6.19](https://cdn.numerade.com/encoded/e976b313-0350-477d-bd51-72ba1eadb651.mp4)||
+|[6.25](https://cdn.numerade.com/encoded/e8cdc261-736a-4be6-80be-0627e262cb35.mp4)||
+|[6.37a](https://cdn.numerade.com/encoded/dd7f41d3-6488-45d0-b1e7-3f02d75e220b.mp4)||
+|[6.39](https://cdn.numerade.com/encoded/8edfa2c7-5191-4c76-8842-daa0ccb4cc41.mp4)||
+|[6.45](https://cdn.numerade.com/encoded/b6b5cdfe-dd98-4fe1-b8ee-d880a8626729.mp4)||
+|[6.57](https://cdn.numerade.com/encoded/339cb26e-4d01-4567-96a3-d3ca33e70aba.mp4)||
 
 
 
