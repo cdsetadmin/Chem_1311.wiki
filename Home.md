@@ -73,7 +73,7 @@
 |||[10.64](https://cdn.numerade.com/encoded/3d264011-7cb2-4d46-be0d-f0c456ba5b86.mp4)|
 
 EXAM: 3
-`todo : 03/02/2020`
+`todo : 03/06/2020`
 | Chapter 6  | Chapter 7 | Chapter 8 | Chapter 9 | Chapter 11 |
 | --- | --- | --- | --- | --- |
 |[6.19](https://cdn.numerade.com/encoded/e976b313-0350-477d-bd51-72ba1eadb651.mp4)||
