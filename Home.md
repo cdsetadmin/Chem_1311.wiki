@@ -76,13 +76,18 @@ EXAM: 3
 `todo : 03/06/2020`
 | Chapter 6  | Chapter 7 | Chapter 8 | Chapter 9 | Chapter 11 |
 | --- | --- | --- | --- | --- |
-|[6.19](https://cdn.numerade.com/encoded/e976b313-0350-477d-bd51-72ba1eadb651.mp4)||
-|[6.25](https://cdn.numerade.com/encoded/e8cdc261-736a-4be6-80be-0627e262cb35.mp4)||
-|[6.37a](https://cdn.numerade.com/encoded/dd7f41d3-6488-45d0-b1e7-3f02d75e220b.mp4)||
-|[6.39](https://cdn.numerade.com/encoded/8edfa2c7-5191-4c76-8842-daa0ccb4cc41.mp4)||
-|[6.45](https://cdn.numerade.com/encoded/b6b5cdfe-dd98-4fe1-b8ee-d880a8626729.mp4)||
-|[6.57](https://cdn.numerade.com/encoded/339cb26e-4d01-4567-96a3-d3ca33e70aba.mp4)||
+|[6.19](https://cdn.numerade.com/encoded/e976b313-0350-477d-bd51-72ba1eadb651.mp4)|[7.25](https://cdn.numerade.com/encoded/3e9354ef-fa49-4f73-9f4a-c7df9cfee980.mp4)|[8.4](https://cdn.numerade.com/encoded/b4383b2d-b516-4a1a-9e40-8fed825b7f8a.mp4)|[9.23](https://cdn.numerade.com/encoded/35315a68-0c36-46c7-894e-79575895e957.mp4)|[11.2](https://cdn.numerade.com/encoded/b84d6b77-8f3b-49a6-820e-79f80cd69f2f.mp4)|
+|[6.25](https://cdn.numerade.com/encoded/e8cdc261-736a-4be6-80be-0627e262cb35.mp4)|[7.27](https://cdn.numerade.com/encoded/3e9354ef-fa49-4f73-9f4a-c7df9cfee980.mp4)|[8.7](https://cdn.numerade.com/encoded/104ce359-e68e-44fe-936a-cff2d9576cef.mp4)|[9.25(a-d)](https://cdn.numerade.com/encoded/bc4b5463-919a-44ef-884f-473073cbda7f.mp4)|[11.6(Youtube Video)](https://www.youtube.com/watch?v=08kGgrqaZXA)|
+|[6.37a](https://cdn.numerade.com/encoded/dd7f41d3-6488-45d0-b1e7-3f02d75e220b.mp4)|[7.43a-c](https://cdn.numerade.com/encoded/b1eb4ad7-a882-4133-9301-86dd0c80906f.mp4)|[8.13](https://cdn.numerade.com/encoded/266fd802-f0ec-4edf-9bfd-e6c615797af8.mp4)|[9.30](https://cdn.numerade.com/encoded/2bd08c2f-3dd8-4858-be70-d2564489614d.mp4)|[11.16](https://cdn.numerade.com/encoded/f194e22a-e450-4636-80ac-92e803151e78.mp4)|
+|[6.39](https://cdn.numerade.com/encoded/8edfa2c7-5191-4c76-8842-daa0ccb4cc41.mp4)|[7.55](https://cdn.numerade.com/encoded/a9a29854-5f6f-4c4a-96d8-578f69fc4dc9.mp4)|[8.17](https://cdn.numerade.com/encoded/b0d90038-ca82-4848-ac91-45a8a04f8319.mp4)|[9.37](https://cdn.numerade.com/encoded/4c57bfcb-afd0-434a-b450-2231d44bc964.mp4)|[11.22](https://cdn.numerade.com/encoded/53f10ee2-a000-47c8-b4eb-4852e55aa8c0.mp4)|
+|[6.45](https://cdn.numerade.com/encoded/b6b5cdfe-dd98-4fe1-b8ee-d880a8626729.mp4)|[7.67](https://cdn.numerade.com/encoded/1a370dac-f6d7-425a-a62a-107b61dbcf7a.mp4)|[8.19](https://cdn.numerade.com/encoded/094fef15-4856-451c-8bd2-b7bc475cca57.mp4)|[9.41](https://cdn.numerade.com/encoded/9d00a757-1c1b-4652-9d7c-db7b46aa36b0.mp4)||
+|[6.57](https://cdn.numerade.com/encoded/339cb26e-4d01-4567-96a3-d3ca33e70aba.mp4)|[7.69](https://cdn.numerade.com/encoded/c6a78d07-9d33-4df7-ab9b-6362f69ac96c.mp4)|[8.41](https://cdn.numerade.com/encoded/00d75282-e91b-4973-a3a3-142ba56fa2cb.mp4)|[9.51](https://cdn.numerade.com/encoded/d13d9ca9-dc7b-4f43-9d63-004613925ecf.mp4)||
+|||[8.47](https://cdn.numerade.com/encoded/582d5d3c-564f-4603-9b63-372f4405c98d.mp4)|
+|||[8.55](https://cdn.numerade.com/encoded/b6e4789b-14f6-47f6-99f1-469555902a3b.mp4)|
 
+![11.6](https://imgur.com/J7pbBse)
+
+![11.6](https://imgur.com/K44xgut)
 
 
 Calculator programs, even though no graphing calculators are allowed. 
