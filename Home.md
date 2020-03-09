@@ -3,9 +3,9 @@
 ## You can download all the calculator files here : https://www.ticalc.org/ 
 
 ### *GOOGLE DRIVE*: [GET THE TEXTBOOK HERE ](https://drive.google.com/file/d/1qu3g8Q8etmBOR7cKcJB6IS1FgewpAKgo/view?usp=sharing) 
-| Torrent file(please seed) | Run out of time| MacOsx issues with lockdown bypass |
-| --- | --- | --- |
-|[Torrent file ](https://thepiratebay.org/torrent/18327335/Chemistry__The_Central_Science_14th_ed_-_Brown)    | [How to glitch a file ](https://www.youtube.com/watch?v=ypcV1UHRyP0&t)     |#todo:log issues and find fix      |
+| Torrent file(please seed) | Run out of time| 
+| --- | --- |
+|[Torrent file ](https://thepiratebay.org/torrent/18327335/Chemistry__The_Central_Science_14th_ed_-_Brown)    | [How to glitch a file ](https://www.youtube.com/watch?v=ypcV1UHRyP0&t)
 > HASH: efd70ba63d965024491ab843d319567ec86f6d98
 
 
