@@ -8,37 +8,7 @@
 |[Torrent file ](https://thepiratebay.org/torrent/18327335/Chemistry__The_Central_Science_14th_ed_-_Brown)    | [How to glitch a file ](https://www.youtube.com/watch?v=ypcV1UHRyP0)
 > HASH: efd70ba63d965024491ab843d319567ec86f6d98
 
-
-
-# EXAM: 2
-
-| Chapter 4  | Chapter 5 | Chapter 10 |
-| --- | --- | --- |
-| [4.21](https://cdn.numerade.com/encoded/631b92cb-a2b3-4eca-bd47-1d8c55c4a0bc.mp4)|
-| [4.22](https://cdn.numerade.com/encoded/f27a4863-0220-4bca-8d2e-bf7d798f9fce.mp4)| 
-| [4.32](https://cdn.numerade.com/encoded/cc5457e4-6cd1-4731-abef-20920f4aedce.mp4)| 
-| [4.37](https://cdn.numerade.com/encoded/628c41f3-281a-4ff5-9870-ab558637791a.mp4)|
-| [4.39](https://cdn.numerade.com/encoded/5e6ca63c-e82c-42cb-9155-057ff251ed13.mp4)| 
-| [4.51 a, b, c](https://cdn.numerade.com/encoded/db8f47f9-35c8-4121-8467-ad3d849cf07e.mp4)| 
-| [4.54 a](https://cdn.numerade.com/encoded/b0df2261-0a5d-40c5-91d4-795e2eff9cde.mp4)| 
-| [4.73](https://cdn.numerade.com/encoded/c5ba0d65-82a9-4836-b3f8-7cec0c086481.mp4)|
-| [4.81](https://cdn.numerade.com/encoded/63f7287e-369c-4c1d-918b-454a45053be2.mp4)|
-| |[5.25](https://cdn.numerade.com/encoded/dbfbac5b-5024-4eb1-a785-89803fdaa39b.mp4)|
-| |[5.31](https://cdn.numerade.com/encoded/cc8379eb-72b8-4bc6-ae1b-212efb4421f1.mp4)|
-| |[5.37](https://cdn.numerade.com/encoded/c945292b-bb0b-4884-812c-a01ae345a3d6.mp4)|
-| |[5.43](https://cdn.numerade.com/encoded/e2043753-28be-4120-a451-48fcf112c779.mp4)|
-| |[5.57](https://cdn.numerade.com/encoded/e8070715-fc6a-4f60-81fb-6b8a6ed93989.mp4)|
-| |[5.65](https://cdn.numerade.com/encoded/79407cbe-d4d4-49ba-a0b1-fdcdbc2be88b.mp4)|
-| |[5.73](https://cdn.numerade.com/encoded/88a41f83-2be0-425a-8414-f0e1313fd93e.mp4)|
-| |[5.83](https://cdn.numerade.com/encoded/d7fe69fe-b594-4954-a4bf-1f454fc61acb.mp4)|
-|||[10.26](https://cdn.numerade.com/encoded/fe3e40d5-ac31-4330-9b97-9819750f17d9.mp4)|
-|||[10.33](https://cdn.numerade.com/encoded/3a01187c-5142-4a55-aa0b-c8141cc7cb7c.mp4)|
-|||[10.34](https://cdn.numerade.com/encoded/cf0defa3-df8b-4e94-b27e-e58bf28ff73f.mp4)|
-|||[10.51](https://cdn.numerade.com/encoded/f2a38843-5c1f-4402-b709-aa0bdf3a43f7.mp4)|
-|||[10.55](https://cdn.numerade.com/encoded/d710bea9-aa16-4e6c-bdab-6772410288c8.mp4)|
-|||[10.64](https://cdn.numerade.com/encoded/3d264011-7cb2-4d46-be0d-f0c456ba5b86.mp4)|
-
-# EXAM: 3
+# EXAM: 3 ¡No manches....guey! Almost done with this! Hell Yeah!
 
 | Chapter 6  | Chapter 7 | Chapter 8 | Chapter 9 | Chapter 11 |
 | --- | --- | --- | --- | --- |
@@ -91,6 +61,35 @@
 ||| [3.61](https://cdn.numerade.com/encoded/a1572791-9424-48d1-ad96-198e7142c4f7.mp4)|
 
 ![Q:2.25](https://i.imgur.com/hhxQJjo.png)
+
+# EXAM: 2
+
+| Chapter 4  | Chapter 5 | Chapter 10 |
+| --- | --- | --- |
+| [4.21](https://cdn.numerade.com/encoded/631b92cb-a2b3-4eca-bd47-1d8c55c4a0bc.mp4)|
+| [4.22](https://cdn.numerade.com/encoded/f27a4863-0220-4bca-8d2e-bf7d798f9fce.mp4)| 
+| [4.32](https://cdn.numerade.com/encoded/cc5457e4-6cd1-4731-abef-20920f4aedce.mp4)| 
+| [4.37](https://cdn.numerade.com/encoded/628c41f3-281a-4ff5-9870-ab558637791a.mp4)|
+| [4.39](https://cdn.numerade.com/encoded/5e6ca63c-e82c-42cb-9155-057ff251ed13.mp4)| 
+| [4.51 a, b, c](https://cdn.numerade.com/encoded/db8f47f9-35c8-4121-8467-ad3d849cf07e.mp4)| 
+| [4.54 a](https://cdn.numerade.com/encoded/b0df2261-0a5d-40c5-91d4-795e2eff9cde.mp4)| 
+| [4.73](https://cdn.numerade.com/encoded/c5ba0d65-82a9-4836-b3f8-7cec0c086481.mp4)|
+| [4.81](https://cdn.numerade.com/encoded/63f7287e-369c-4c1d-918b-454a45053be2.mp4)|
+| |[5.25](https://cdn.numerade.com/encoded/dbfbac5b-5024-4eb1-a785-89803fdaa39b.mp4)|
+| |[5.31](https://cdn.numerade.com/encoded/cc8379eb-72b8-4bc6-ae1b-212efb4421f1.mp4)|
+| |[5.37](https://cdn.numerade.com/encoded/c945292b-bb0b-4884-812c-a01ae345a3d6.mp4)|
+| |[5.43](https://cdn.numerade.com/encoded/e2043753-28be-4120-a451-48fcf112c779.mp4)|
+| |[5.57](https://cdn.numerade.com/encoded/e8070715-fc6a-4f60-81fb-6b8a6ed93989.mp4)|
+| |[5.65](https://cdn.numerade.com/encoded/79407cbe-d4d4-49ba-a0b1-fdcdbc2be88b.mp4)|
+| |[5.73](https://cdn.numerade.com/encoded/88a41f83-2be0-425a-8414-f0e1313fd93e.mp4)|
+| |[5.83](https://cdn.numerade.com/encoded/d7fe69fe-b594-4954-a4bf-1f454fc61acb.mp4)|
+|||[10.26](https://cdn.numerade.com/encoded/fe3e40d5-ac31-4330-9b97-9819750f17d9.mp4)|
+|||[10.33](https://cdn.numerade.com/encoded/3a01187c-5142-4a55-aa0b-c8141cc7cb7c.mp4)|
+|||[10.34](https://cdn.numerade.com/encoded/cf0defa3-df8b-4e94-b27e-e58bf28ff73f.mp4)|
+|||[10.51](https://cdn.numerade.com/encoded/f2a38843-5c1f-4402-b709-aa0bdf3a43f7.mp4)|
+|||[10.55](https://cdn.numerade.com/encoded/d710bea9-aa16-4e6c-bdab-6772410288c8.mp4)|
+|||[10.64](https://cdn.numerade.com/encoded/3d264011-7cb2-4d46-be0d-f0c456ba5b86.mp4)|
+
 
 Calculator programs, even though no graphing calculators are allowed. 
 
